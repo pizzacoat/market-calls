@@ -1,4 +1,4 @@
-# Week ahead: Nov 16 – Nov 20, 2026
+# Week ahead: Nov 23 – Nov 27, 2026
 
 Pick 1–2 events, make your call **before** the release, and log it here: [**New call**](https://github.com/pizzacoat/market-calls/issues/new?template=new-call.yml)
 
@@ -6,17 +6,11 @@ Pick 1–2 events, make your call **before** the release, and log it here: [**Ne
 
 | Day | Time (ET) | Event | Type |
 |---|---|---|---|
-| Tue Nov 17 | 08:30 | Retail sales, October (Census) | Other |
-| Wed Nov 18 | 14:00 | Fed minutes (October meeting) | FOMC |
+| Wed Nov 25 | 08:30 | GDP, Q3 2026 (second estimate) | GDP |
+| Wed Nov 25 | 08:30 | PCE inflation / personal income & spending, October | PCE |
 
 ## Earnings on your watchlist
 
-| Day | Company | Timing | Market reacts |
-|---|---|---|---|
-| Tue Nov 17 | HD | before the open | same day |
-| Tue Nov 17 | NVDA | after the close | next trading day |
-| Wed Nov 18 | LOW | before the open | same day |
-| Wed Nov 18 | TGT | before the open | same day |
-| Thu Nov 19 | WMT | before the open | same day |
+_None of your watchlist companies report this week._
 
 **Reminder:** the reaction date is the trading day the market reacts. For data released before 9:30 ET it's the same day; for earnings after the close it's the next trading day.
