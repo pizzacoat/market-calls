@@ -1,4 +1,4 @@
-# Week ahead: Nov 23 – Nov 27, 2026
+# Week ahead: Nov 30 – Dec 4, 2026
 
 Pick 1–2 events, make your call **before** the release, and log it here: [**New call**](https://github.com/pizzacoat/market-calls/issues/new?template=new-call.yml)
 
@@ -6,8 +6,8 @@ Pick 1–2 events, make your call **before** the release, and log it here: [**Ne
 
 | Day | Time (ET) | Event | Type |
 |---|---|---|---|
-| Wed Nov 25 | 08:30 | GDP, Q3 2026 (second estimate) | GDP |
-| Wed Nov 25 | 08:30 | PCE inflation / personal income & spending, October | PCE |
+| Tue Dec 1 | 10:00 | Job openings (JOLTS), October | JOLTS |
+| Fri Dec 4 | 08:30 | Jobs report, November | Jobs |
 
 ## Earnings on your watchlist
 
